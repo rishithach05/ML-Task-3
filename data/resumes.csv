@@ -1,0 +1,481 @@
+candidate_id,name,domain,years_experience,skills,resume_text
+1,Alice Johnson,web_dev,1,"unit testing, sql, business intelligence, nodejs, react, etl, javascript","Alice Johnson
+
+SUMMARY
+A motivated professional with hands-on experience in unit testing, sql, business intelligence, nodejs, react, etl, javascript.
+
+EXPERIENCE
+Worked as a software engineer at TechCorp for 2 years, developing Python-based data pipelines.
+
+EDUCATION
+B.Tech in Computer Science from IIT Delhi, 2022.
+
+SKILLS
+unit testing, sql, business intelligence, nodejs, react, etl, javascript
+
+CERTIFICATIONS
+Completed online courses in sql and sql."
+2,Marcus Chen,web_dev,5,"mongodb, sql, angular, rest api, docker, aws","Marcus Chen
+
+SUMMARY
+A motivated professional with hands-on experience in mongodb, sql, angular, rest api, docker, aws.
+
+EXPERIENCE
+3 years of experience as a full-stack developer, building scalable web applications.
+
+EDUCATION
+MBA with focus on Business Analytics from IIM Ahmedabad, 2022.
+
+SKILLS
+mongodb, sql, angular, rest api, docker, aws
+
+CERTIFICATIONS
+Completed online courses in angular and sql."
+3,Priya Patel,data_science,6,"nlp, deep learning, python, computer vision, data visualization, tensorflow, scikit-learn, keras, model evaluation, pytorch","Priya Patel
+
+SUMMARY
+A motivated professional with hands-on experience in nlp, deep learning, python, computer vision, data visualization, tensorflow, scikit-learn, keras, model evaluation, pytorch.
+
+EXPERIENCE
+Backend developer at FinTech firm, built REST APIs and integrated third-party payment services.
+
+EDUCATION
+M.S. in Data Science from Stanford University, 2021.
+
+SKILLS
+nlp, deep learning, python, computer vision, data visualization, tensorflow, scikit-learn, keras, model evaluation, pytorch
+
+CERTIFICATIONS
+Completed online courses in deep learning and model evaluation."
+4,James Okafor,data_science,5,"pandas, deep learning, data visualization, machine learning, tensorflow, excel, scikit-learn, data cleaning, spark, model evaluation, pytorch","James Okafor
+
+SUMMARY
+A motivated professional with hands-on experience in pandas, deep learning, data visualization, machine learning, tensorflow, excel, scikit-learn, data cleaning, spark, model evaluation, pytorch.
+
+EXPERIENCE
+Research assistant at State University, conducted statistical analysis for psychology studies.
+
+EDUCATION
+B.Sc. in Statistics from Delhi University, 2023.
+
+SKILLS
+pandas, deep learning, data visualization, machine learning, tensorflow, excel, scikit-learn, data cleaning, spark, model evaluation, pytorch
+
+CERTIFICATIONS
+Completed online courses in excel and machine learning."
+5,Sofia Martinez,web_dev,5,"sql, angular, webpack, nodejs, javascript, express, aws","Sofia Martinez
+
+SUMMARY
+A motivated professional with hands-on experience in sql, angular, webpack, nodejs, javascript, express, aws.
+
+EXPERIENCE
+Backend developer at FinTech firm, built REST APIs and integrated third-party payment services.
+
+EDUCATION
+B.E. in Information Technology from VIT, 2022.
+
+SKILLS
+sql, angular, webpack, nodejs, javascript, express, aws
+
+CERTIFICATIONS
+Completed online courses in aws and aws."
+6,Arjun Sharma,data_analyst,7,"reporting, data visualization, data cleaning, a/b testing, data storytelling, google analytics, python, numpy","Arjun Sharma
+
+SUMMARY
+A motivated professional with hands-on experience in reporting, data visualization, data cleaning, a/b testing, data storytelling, google analytics, python, numpy.
+
+EXPERIENCE
+Research assistant at State University, conducted statistical analysis for psychology studies.
+
+EDUCATION
+B.E. in Information Technology from VIT, 2022.
+
+SKILLS
+reporting, data visualization, data cleaning, a/b testing, data storytelling, google analytics, python, numpy
+
+CERTIFICATIONS
+Completed online courses in python and numpy."
+7,Emily Zhang,data_science,1,"feature engineering, computer vision, tensorflow, spark, data cleaning, a/b testing, statistics, numpy","Emily Zhang
+
+SUMMARY
+A motivated professional with hands-on experience in feature engineering, computer vision, tensorflow, spark, data cleaning, a/b testing, statistics, numpy.
+
+EXPERIENCE
+Backend developer at FinTech firm, built REST APIs and integrated third-party payment services.
+
+EDUCATION
+B.Tech in Electronics from NIT Trichy, 2023.
+
+SKILLS
+feature engineering, computer vision, tensorflow, spark, data cleaning, a/b testing, statistics, numpy
+
+CERTIFICATIONS
+Completed online courses in feature engineering and computer vision."
+8,David Kimura,data_science,5,"mongodb, deep learning, tableau, feature engineering, computer vision, data visualization, vue, data cleaning, statistics, pytorch","David Kimura
+
+SUMMARY
+A motivated professional with hands-on experience in mongodb, deep learning, tableau, feature engineering, computer vision, data visualization, vue, data cleaning, statistics, pytorch.
+
+EXPERIENCE
+Backend developer at FinTech firm, built REST APIs and integrated third-party payment services.
+
+EDUCATION
+M.Tech in Artificial Intelligence from IIT Bombay, 2023.
+
+SKILLS
+mongodb, deep learning, tableau, feature engineering, computer vision, data visualization, vue, data cleaning, statistics, pytorch
+
+CERTIFICATIONS
+Completed online courses in deep learning and computer vision."
+9,Anika Müller,web_dev,2,"unit testing, rest api, docker, nodejs, vue, react, typescript, express, graphql, aws, git, responsive design","Anika Müller
+
+SUMMARY
+A motivated professional with hands-on experience in unit testing, rest api, docker, nodejs, vue, react, typescript, express, graphql, aws, git, responsive design.
+
+EXPERIENCE
+3 years of experience as a full-stack developer, building scalable web applications.
+
+EDUCATION
+B.Sc. in Computer Science from BITS Pilani, 2021.
+
+SKILLS
+unit testing, rest api, docker, nodejs, vue, react, typescript, express, graphql, aws, git, responsive design
+
+CERTIFICATIONS
+Completed online courses in graphql and graphql."
+10,Rahul Gupta,data_analyst,7,"sql, tableau, looker, business intelligence, reporting, deep learning, r, typescript, etl, data cleaning, google analytics, statistics, excel","Rahul Gupta
+
+SUMMARY
+A motivated professional with hands-on experience in sql, tableau, looker, business intelligence, reporting, deep learning, r, typescript, etl, data cleaning, google analytics, statistics, excel.
+
+EXPERIENCE
+3 years of experience as a full-stack developer, building scalable web applications.
+
+EDUCATION
+B.Sc. in Statistics from Delhi University, 2023.
+
+SKILLS
+sql, tableau, looker, business intelligence, reporting, deep learning, r, typescript, etl, data cleaning, google analytics, statistics, excel
+
+CERTIFICATIONS
+Completed online courses in etl and looker."
+11,Laura Bianchi,data_science,8,"pandas, nlp, tableau, sql, feature engineering, computer vision, data visualization, machine learning, tensorflow, scikit-learn, react, statistics","Laura Bianchi
+
+SUMMARY
+A motivated professional with hands-on experience in pandas, nlp, tableau, sql, feature engineering, computer vision, data visualization, machine learning, tensorflow, scikit-learn, react, statistics.
+
+EXPERIENCE
+Research assistant at State University, conducted statistical analysis for psychology studies.
+
+EDUCATION
+B.Tech in Computer Science from IIT Delhi, 2022.
+
+SKILLS
+pandas, nlp, tableau, sql, feature engineering, computer vision, data visualization, machine learning, tensorflow, scikit-learn, react, statistics
+
+CERTIFICATIONS
+Completed online courses in sql and scikit-learn."
+12,Kevin Osei,data_science,7,"deep learning, sql, machine learning, scikit-learn, statistics, model evaluation","Kevin Osei
+
+SUMMARY
+A motivated professional with hands-on experience in deep learning, sql, machine learning, scikit-learn, statistics, model evaluation.
+
+EXPERIENCE
+Junior data analyst at RetailCo, created weekly reports and maintained SQL databases.
+
+EDUCATION
+M.Tech in Artificial Intelligence from IIT Bombay, 2023.
+
+SKILLS
+deep learning, sql, machine learning, scikit-learn, statistics, model evaluation
+
+CERTIFICATIONS
+Completed online courses in sql and statistics."
+13,Neha Reddy,data_science,5,"pandas, sql, nlp, python, feature engineering, tensorflow, scikit-learn, vue, spark, model evaluation, keras, r, numpy","Neha Reddy
+
+SUMMARY
+A motivated professional with hands-on experience in pandas, sql, nlp, python, feature engineering, tensorflow, scikit-learn, vue, spark, model evaluation, keras, r, numpy.
+
+EXPERIENCE
+Worked as a software engineer at TechCorp for 2 years, developing Python-based data pipelines.
+
+EDUCATION
+MBA with focus on Business Analytics from IIM Ahmedabad, 2022.
+
+SKILLS
+pandas, sql, nlp, python, feature engineering, tensorflow, scikit-learn, vue, spark, model evaluation, keras, r, numpy
+
+CERTIFICATIONS
+Completed online courses in numpy and sql."
+14,Thomas Weber,data_science,0,"tableau, nodejs, machine learning, tensorflow, typescript, spark, css, statistics, model evaluation, pytorch, numpy","Thomas Weber
+
+SUMMARY
+A motivated professional with hands-on experience in tableau, nodejs, machine learning, tensorflow, typescript, spark, css, statistics, model evaluation, pytorch, numpy.
+
+EXPERIENCE
+Worked as a software engineer at TechCorp for 2 years, developing Python-based data pipelines.
+
+EDUCATION
+M.S. in Computer Science from Carnegie Mellon University, 2021.
+
+SKILLS
+tableau, nodejs, machine learning, tensorflow, typescript, spark, css, statistics, model evaluation, pytorch, numpy
+
+CERTIFICATIONS
+Completed online courses in nodejs and tensorflow."
+15,Fatima Al-Sayed,data_science,0,"pandas, python, angular, business intelligence, computer vision, machine learning, scikit-learn, r, data cleaning, spark, html, statistics, model evaluation, pytorch, numpy","Fatima Al-Sayed
+
+SUMMARY
+A motivated professional with hands-on experience in pandas, python, angular, business intelligence, computer vision, machine learning, scikit-learn, r, data cleaning, spark, html, statistics, model evaluation, pytorch, numpy.
+
+EXPERIENCE
+Freelance web developer with expertise in building responsive e-commerce websites.
+
+EDUCATION
+B.E. in Information Technology from VIT, 2022.
+
+SKILLS
+pandas, python, angular, business intelligence, computer vision, machine learning, scikit-learn, r, data cleaning, spark, html, statistics, model evaluation, pytorch, numpy
+
+CERTIFICATIONS
+Completed online courses in spark and statistics."
+16,Carlos Rivera,web_dev,3,"unit testing, rest api, webpack, vue, html, express, graphql, javascript, css, responsive design","Carlos Rivera
+
+SUMMARY
+A motivated professional with hands-on experience in unit testing, rest api, webpack, vue, html, express, graphql, javascript, css, responsive design.
+
+EXPERIENCE
+Data science intern, built a customer churn prediction model using scikit-learn.
+
+EDUCATION
+M.S. in Data Science from Stanford University, 2021.
+
+SKILLS
+unit testing, rest api, webpack, vue, html, express, graphql, javascript, css, responsive design
+
+CERTIFICATIONS
+Completed online courses in graphql and rest api."
+17,Yuki Tanaka,data_analyst,4,"looker, tableau, business intelligence, power bi, data storytelling, pivot tables, python, numpy","Yuki Tanaka
+
+SUMMARY
+A motivated professional with hands-on experience in looker, tableau, business intelligence, power bi, data storytelling, pivot tables, python, numpy.
+
+EXPERIENCE
+Research assistant at State University, conducted statistical analysis for psychology studies.
+
+EDUCATION
+B.E. in Information Technology from VIT, 2022.
+
+SKILLS
+looker, tableau, business intelligence, power bi, data storytelling, pivot tables, python, numpy
+
+CERTIFICATIONS
+Completed online courses in python and business intelligence."
+18,Siddharth Nair,web_dev,5,"rest api, reporting, docker, react, typescript, spark, html, javascript, graphql, aws, css, python","Siddharth Nair
+
+SUMMARY
+A motivated professional with hands-on experience in rest api, reporting, docker, react, typescript, spark, html, javascript, graphql, aws, css, python.
+
+EXPERIENCE
+Interned at DataInsights LLC, performing exploratory data analysis and building dashboards.
+
+EDUCATION
+B.E. in Information Technology from VIT, 2022.
+
+SKILLS
+rest api, reporting, docker, react, typescript, spark, html, javascript, graphql, aws, css, python
+
+CERTIFICATIONS
+Completed online courses in typescript and docker."
+19,Amara Diallo,web_dev,4,"unit testing, rest api, computer vision, webpack, docker, nodejs, machine learning, react, vue, redux, html, javascript, aws, css, git","Amara Diallo
+
+SUMMARY
+A motivated professional with hands-on experience in unit testing, rest api, computer vision, webpack, docker, nodejs, machine learning, react, vue, redux, html, javascript, aws, css, git.
+
+EXPERIENCE
+Research assistant at State University, conducted statistical analysis for psychology studies.
+
+EDUCATION
+B.E. in Information Technology from VIT, 2022.
+
+SKILLS
+unit testing, rest api, computer vision, webpack, docker, nodejs, machine learning, react, vue, redux, html, javascript, aws, css, git
+
+CERTIFICATIONS
+Completed online courses in vue and react."
+20,Lucas Ferreira,data_science,2,"sql, machine learning, spark, statistics, python","Lucas Ferreira
+
+SUMMARY
+A motivated professional with hands-on experience in sql, machine learning, spark, statistics, python.
+
+EXPERIENCE
+3 years of experience as a full-stack developer, building scalable web applications.
+
+EDUCATION
+M.Tech in Artificial Intelligence from IIT Bombay, 2023.
+
+SKILLS
+sql, machine learning, spark, statistics, python
+
+CERTIFICATIONS
+Completed online courses in statistics and python."
+21,Hannah Schmidt,web_dev,3,"mongodb, rest api, angular, webpack, nodejs, redux, react, html, express, javascript, css, git, responsive design","Hannah Schmidt
+
+SUMMARY
+A motivated professional with hands-on experience in mongodb, rest api, angular, webpack, nodejs, redux, react, html, express, javascript, css, git, responsive design.
+
+EXPERIENCE
+Worked as a software engineer at TechCorp for 2 years, developing Python-based data pipelines.
+
+EDUCATION
+B.Sc. in Computer Science from BITS Pilani, 2021.
+
+SKILLS
+mongodb, rest api, angular, webpack, nodejs, redux, react, html, express, javascript, css, git, responsive design
+
+CERTIFICATIONS
+Completed online courses in css and webpack."
+22,Omar Farouk,web_dev,6,"unit testing, sql, mongodb, nodejs, machine learning, vue, spark, dashboards, html, express, javascript, graphql, aws","Omar Farouk
+
+SUMMARY
+A motivated professional with hands-on experience in unit testing, sql, mongodb, nodejs, machine learning, vue, spark, dashboards, html, express, javascript, graphql, aws.
+
+EXPERIENCE
+3 years of experience as a full-stack developer, building scalable web applications.
+
+EDUCATION
+M.S. in Data Science from Stanford University, 2021.
+
+SKILLS
+unit testing, sql, mongodb, nodejs, machine learning, vue, spark, dashboards, html, express, javascript, graphql, aws
+
+CERTIFICATIONS
+Completed online courses in unit testing and dashboards."
+23,Divya Menon,data_science,1,"pandas, python, computer vision, data visualization, machine learning, scikit-learn, r, spark, data storytelling, aws, statistics, model evaluation, pytorch, numpy","Divya Menon
+
+SUMMARY
+A motivated professional with hands-on experience in pandas, python, computer vision, data visualization, machine learning, scikit-learn, r, spark, data storytelling, aws, statistics, model evaluation, pytorch, numpy.
+
+EXPERIENCE
+Research assistant at State University, conducted statistical analysis for psychology studies.
+
+EDUCATION
+B.Tech in Computer Science from IIT Delhi, 2022.
+
+SKILLS
+pandas, python, computer vision, data visualization, machine learning, scikit-learn, r, spark, data storytelling, aws, statistics, model evaluation, pytorch, numpy
+
+CERTIFICATIONS
+Completed online courses in machine learning and computer vision."
+24,Ryan O'Brien,web_dev,4,"mongodb, rest api, docker, redux, react, typescript, css, git, responsive design","Ryan O'Brien
+
+SUMMARY
+A motivated professional with hands-on experience in mongodb, rest api, docker, redux, react, typescript, css, git, responsive design.
+
+EXPERIENCE
+Data science intern, built a customer churn prediction model using scikit-learn.
+
+EDUCATION
+B.E. in Information Technology from VIT, 2022.
+
+SKILLS
+mongodb, rest api, docker, redux, react, typescript, css, git, responsive design
+
+CERTIFICATIONS
+Completed online courses in mongodb and css."
+25,Mei Lin,data_science,8,"nlp, deep learning, sql, tableau, pandas, machine learning, tensorflow, spark, data cleaning, model evaluation, keras, statistics, r, pytorch","Mei Lin
+
+SUMMARY
+A motivated professional with hands-on experience in nlp, deep learning, sql, tableau, pandas, machine learning, tensorflow, spark, data cleaning, model evaluation, keras, statistics, r, pytorch.
+
+EXPERIENCE
+Machine learning engineer at AI Startup, trained and deployed NLP models in production.
+
+EDUCATION
+M.Tech in Artificial Intelligence from IIT Bombay, 2023.
+
+SKILLS
+nlp, deep learning, sql, tableau, pandas, machine learning, tensorflow, spark, data cleaning, model evaluation, keras, statistics, r, pytorch
+
+CERTIFICATIONS
+Completed online courses in sql and tableau."
+26,Eitan Cohen,web_dev,7,"unit testing, mongodb, angular, webpack, nodejs, tensorflow, react, typescript, html, aws, git, responsive design","Eitan Cohen
+
+SUMMARY
+A motivated professional with hands-on experience in unit testing, mongodb, angular, webpack, nodejs, tensorflow, react, typescript, html, aws, git, responsive design.
+
+EXPERIENCE
+Business intelligence analyst at BankCo, built Tableau dashboards for executive stakeholders.
+
+EDUCATION
+B.Tech in Electronics from NIT Trichy, 2023.
+
+SKILLS
+unit testing, mongodb, angular, webpack, nodejs, tensorflow, react, typescript, html, aws, git, responsive design
+
+CERTIFICATIONS
+Completed online courses in git and webpack."
+27,Aisha Nwosu,web_dev,2,"sql, angular, nodejs, vue, typescript, javascript, git","Aisha Nwosu
+
+SUMMARY
+A motivated professional with hands-on experience in sql, angular, nodejs, vue, typescript, javascript, git.
+
+EXPERIENCE
+Junior data analyst at RetailCo, created weekly reports and maintained SQL databases.
+
+EDUCATION
+B.E. in Information Technology from VIT, 2022.
+
+SKILLS
+sql, angular, nodejs, vue, typescript, javascript, git
+
+CERTIFICATIONS
+Completed online courses in sql and sql."
+28,Mateo González,data_science,8,"pandas, deep learning, tableau, sql, feature engineering, computer vision, python, machine learning, tensorflow, spark, data cleaning, r","Mateo González
+
+SUMMARY
+A motivated professional with hands-on experience in pandas, deep learning, tableau, sql, feature engineering, computer vision, python, machine learning, tensorflow, spark, data cleaning, r.
+
+EXPERIENCE
+Junior data analyst at RetailCo, created weekly reports and maintained SQL databases.
+
+EDUCATION
+B.Sc. in Statistics from Delhi University, 2023.
+
+SKILLS
+pandas, deep learning, tableau, sql, feature engineering, computer vision, python, machine learning, tensorflow, spark, data cleaning, r
+
+CERTIFICATIONS
+Completed online courses in machine learning and pandas."
+29,Parveen Kaur,web_dev,7,"business intelligence, nodejs, vue, typescript, etl, aws, git, excel, responsive design","Parveen Kaur
+
+SUMMARY
+A motivated professional with hands-on experience in business intelligence, nodejs, vue, typescript, etl, aws, git, excel, responsive design.
+
+EXPERIENCE
+Business intelligence analyst at BankCo, built Tableau dashboards for executive stakeholders.
+
+EDUCATION
+B.Sc. in Statistics from Delhi University, 2023.
+
+SKILLS
+business intelligence, nodejs, vue, typescript, etl, aws, git, excel, responsive design
+
+CERTIFICATIONS
+Completed online courses in excel and etl."
+30,Dmitri Volkov,data_analyst,6,"pandas, tableau, reporting, data visualization, nodejs, react, a/b testing, power bi, data storytelling, html, statistics, python","Dmitri Volkov
+
+SUMMARY
+A motivated professional with hands-on experience in pandas, tableau, reporting, data visualization, nodejs, react, a/b testing, power bi, data storytelling, html, statistics, python.
+
+EXPERIENCE
+3 years of experience as a full-stack developer, building scalable web applications.
+
+EDUCATION
+B.E. in Information Technology from VIT, 2022.
+
+SKILLS
+pandas, tableau, reporting, data visualization, nodejs, react, a/b testing, power bi, data storytelling, html, statistics, python
+
+CERTIFICATIONS
+Completed online courses in python and reporting."

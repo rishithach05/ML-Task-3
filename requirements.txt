@@ -1,0 +1,11 @@
+nltk
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+jupyter
+ipykernel
+# spacy is optional — install manually if your Python version supports it:
+# pip install spacy && python -m spacy download en_core_web_sm
+pypdf
